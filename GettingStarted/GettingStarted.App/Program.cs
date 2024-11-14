@@ -6,9 +6,10 @@ namespace GettingStarted.App
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello Pro Grammer TV!");
-            Console.WriteLine("Test commit");
-            Console.WriteLine("Last line");
+            Console.WriteLine("Hello Pro Grammer TV! KentLou");
+            Console.WriteLine("Test commit KentLou");
+            Console.WriteLine("Last line KentLou");
+            
         }
     }
 }
